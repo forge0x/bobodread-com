@@ -128,6 +128,27 @@
       margin: 12px 0;
     }
 
+    .support-box {
+      padding: 12px;
+      border: 2px solid #222;
+      background: #ffffcc;
+      margin: 12px 0 18px;
+    }
+
+    .support-box h2 {
+      margin-top: 0;
+    }
+
+    .address {
+      display: block;
+      padding: 8px;
+      border: 1px inset #ccc;
+      background: #fff;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 0.88rem;
+      overflow-wrap: anywhere;
+    }
+
     .work-table {
       width: 100%;
       border-collapse: collapse;
@@ -330,6 +351,22 @@
 
   <hr>
 
+  <section id="support" class="support-box">
+    <h2>Support</h2>
+    <p>
+      If my work has helped you, these are the easiest ways to support it.
+    </p>
+    <ul>
+      <li><a href="https://github.com/sponsors/bobodread876">Sponsor me on GitHub</a></li>
+      <li><button type="button" onclick="openZapModal()">Zap via Lightning</button></li>
+      <li><a href="https://www.fygaro.com/en/pb/93b0f6b8-652f-4965-8387-2285e3c92df0/">Donate by card</a></li>
+      <li>
+        Bitcoin on-chain:
+        <code class="address">bc1qjl5k8pxvqm5vsdzlhsxw59g73sydc4p2zdt4lsh24j8dv43uvdvqz4y0z7</code>
+      </li>
+    </ul>
+  </section>
+
   <section id="work">
     <h2>Work</h2>
     <table class="work-table">
@@ -381,17 +418,6 @@
     <p>
       Podcasts, talks, interviews, articles, and notes live here:
       <a href="./media.html">Media &amp; Writing</a>.
-    </p>
-  </section>
-
-  <section id="support">
-    <h2>Support</h2>
-    <p>
-      If my work has helped you, you can send a Lightning zap or donate by card.
-    </p>
-    <p class="button-row">
-      <button type="button" onclick="openZapModal()">Zap via Lightning</button>
-      <a href="https://www.fygaro.com/en/pb/93b0f6b8-652f-4965-8387-2285e3c92df0/">Donate by card</a>
     </p>
   </section>
 
