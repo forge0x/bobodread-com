@@ -128,17 +128,6 @@
       margin: 12px 0;
     }
 
-    .support-box {
-      padding: 12px;
-      border: 2px solid #222;
-      background: #ffffcc;
-      margin: 12px 0 18px;
-    }
-
-    .support-box h2 {
-      margin-top: 0;
-    }
-
     .address {
       display: block;
       padding: 8px;
@@ -147,23 +136,6 @@
       font-family: "Courier New", Courier, monospace;
       font-size: 0.88rem;
       overflow-wrap: anywhere;
-    }
-
-    .support-box h3 {
-      margin-top: 18px;
-      padding-bottom: 3px;
-      border-bottom: 1px solid #999;
-    }
-
-    .support-box ul {
-      margin-bottom: 12px;
-    }
-
-    .note {
-      padding: 8px;
-      border: 1px dashed #777;
-      background: #ffffee;
-      font-size: 0.94rem;
     }
 
     .work-table {
@@ -368,55 +340,6 @@
 
   <hr>
 
-  <section id="support" class="support-box">
-    <h2>Support</h2>
-    <p>
-      If my work has helped you, here are useful ways to support it.
-    </p>
-
-    <h3>Monthly support</h3>
-    <ul>
-      <li><a href="https://github.com/sponsors/bobodread876">GitHub Sponsors</a> — application submitted; use this when the page goes live.</li>
-      <li>Suggested levels: $5/month coffee, $21/month meetup support, $100/month freedom tech patron.</li>
-    </ul>
-
-    <h3>Fund specific work</h3>
-    <ul>
-      <li>Flash Caribbean adoption work</li>
-      <li>Island Bitcoin meetups and education</li>
-      <li>Open-source Bitcoin / Nostr experiments</li>
-      <li>Patoo agent infrastructure</li>
-    </ul>
-
-    <h3>Bitcoin / Lightning</h3>
-    <ul>
-      <li><button type="button" onclick="openZapModal()">Zap via Lightning</button></li>
-      <li><a href="https://njump.me/npub1qqqqqq0u2gj96tdfvqymdqn739k4s0h9rzdwyegfmalv28j7a5ssh5ntu2">Zap me on Nostr</a></li>
-      <li>
-        Bitcoin on-chain:
-        <code class="address">bc1qjl5k8pxvqm5vsdzlhsxw59g73sydc4p2zdt4lsh24j8dv43uvdvqz4y0z7</code>
-      </li>
-      <li>BTCPay invoice: <a href="mailto:dread@islandbitcoin.com?subject=BTCPay%20invoice">email me</a> for a payment request.</li>
-    </ul>
-
-    <h3>Sponsor a meetup</h3>
-    <p>
-      Help cover venue, food, printed material, hardware wallets, or travel for Island Bitcoin events.
-      Email <a href="mailto:dread@islandbitcoin.com?subject=Sponsor%20an%20Island%20Bitcoin%20meetup">dread@islandbitcoin.com</a>.
-    </p>
-
-    <h3>Company sponsorship</h3>
-    <p>
-      Companies can sponsor Caribbean Bitcoin education, open-source work, or community onboarding.
-      Email <a href="mailto:dread@islandbitcoin.com?subject=Company%20sponsorship">dread@islandbitcoin.com</a>.
-    </p>
-
-    <p class="note">
-      Card donations still work here:
-      <a href="https://www.fygaro.com/en/pb/93b0f6b8-652f-4965-8387-2285e3c92df0/">Donate by card</a>.
-    </p>
-  </section>
-
   <section id="work">
     <h2>Work</h2>
     <table class="work-table">
@@ -469,6 +392,24 @@
       Podcasts, talks, interviews, articles, and notes live here:
       <a href="./media.html">Media &amp; Writing</a>.
     </p>
+  </section>
+
+  <section id="support">
+    <h2>Support</h2>
+    <div class="box">
+      <p>If my work has helped you, here are useful ways to support it.</p>
+      <ul>
+        <li><a href="https://github.com/sponsors/bobodread876">GitHub Sponsors</a> — application submitted. Suggested levels: $5 coffee, $21 meetup support, $100 freedom tech patron.</li>
+        <li>Fund specific work: Flash Caribbean adoption, Island Bitcoin meetups, open-source Bitcoin / Nostr experiments, or Patoo infrastructure.</li>
+        <li><button type="button" onclick="openZapModal()">Zap via Lightning</button> or <a href="https://njump.me/npub1qqqqqq0u2gj96tdfvqymdqn739k4s0h9rzdwyegfmalv28j7a5ssh5ntu2">zap me on Nostr</a>.</li>
+        <li>
+          Bitcoin on-chain:
+          <code class="address">bc1qjl5k8pxvqm5vsdzlhsxw59g73sydc4p2zdt4lsh24j8dv43uvdvqz4y0z7</code>
+        </li>
+        <li>BTCPay invoice, meetup sponsorship, or company sponsorship: <a href="mailto:dread@islandbitcoin.com?subject=Support%20Dread's%20work">email me</a>.</li>
+        <li><a href="https://www.fygaro.com/en/pb/93b0f6b8-652f-4965-8387-2285e3c92df0/">Donate by card</a>.</li>
+      </ul>
+    </div>
   </section>
 
   <section id="links">
